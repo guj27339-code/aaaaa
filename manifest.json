@@ -1,0 +1,12 @@
+{
+  "name": "Бизнес-Навигатор",
+  "short_name": "БизнесН",
+  "description": "Пошаговый помощник для запуска собственного дела",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f1e8",
+  "theme_color": "#1d6f5b",
+  "icons": [
+    { "src": "assets/icons/icon.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

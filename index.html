@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f1e8" />
+  <meta name="description" content="Бизнес-Навигатор — цифровой помощник для запуска малого бизнеса: план действий, налоги, документы, AI-подсказки и бета-оплата." />
+  <title>Бизнес‑Навигатор — пошаговый запуск бизнеса</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Бизнес-Навигатор">
+      <span class="brand-mark">БН</span>
+      <span class="brand-text">Бизнес‑Навигатор</span>
+    </a>
+    <nav class="desktop-nav" aria-label="Главная навигация">
+      <a href="#product">Продукт</a>
+      <a href="#tools">Инструменты</a>
+      <a href="#pricing">Тарифы</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="ghost-btn" data-open-chat>ИИ‑помощник</button>
+      <button class="primary-btn small" data-scroll-to="wizard">Начать</button>
+      <button class="burger" type="button" aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" aria-hidden="true">
+    <a href="#product">Продукт</a>
+    <a href="#tools">Инструменты</a>
+    <a href="#pricing">Тарифы</a>
+    <a href="#faq">FAQ</a>
+  </div>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> MVP для начинающих предпринимателей</p>
+        <h1>Не презентация. Рабочий сайт‑приложение для запуска бизнеса с нуля.</h1>
+        <p class="lead">Пользователь вводит идею, получает дорожную карту, пример налогов, чек‑лист документов, расчёт юнит‑экономики и подсказки ассистента.</p>
+        <div class="hero-actions">
+          <button class="primary-btn" data-scroll-to="wizard">Собрать мой план</button>
+          <button class="secondary-btn" data-open-payment="pro">Оформить Pro beta</button>
+        </div>
+        <div class="trust-row" aria-label="Ключевые преимущества">
+          <div><b>7 мин</b><span>до первого плана</span></div>
+          <div><b>0 ₽</b><span>старт в beta</span></div>
+          <div><b>PWA</b><span>работает как приложение</span></div>
+        </div>
+      </div>
+
+      <div class="hero-device reveal" aria-label="Демонстрация интерфейса">
+        <div class="browser-card floating-card card-a">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <div class="mini-title">Сегодня</div>
+          <div class="mini-check done">Выбрать формат: ИП / НПД / ООО</div>
+          <div class="mini-check done">Оценить налоги</div>
+          <div class="mini-check">Подготовить документы</div>
+        </div>
+        <div class="phone-shell">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <div class="app-top">
+              <span>Бизнес‑план</span>
+              <strong>72%</strong>
+            </div>
+            <div class="progress"><i style="width:72%"></i></div>
+            <div class="metric-grid">
+              <article><span>Старт</span><b>14 дней</b></article>
+              <article><span>Налоги</span><b>6%</b></article>
+            </div>
+            <div class="route-card">
+              <div class="route-step active">1</div>
+              <div><b>Опиши идею</b><span>Формат, город, доход</span></div>
+            </div>
+            <div class="route-card">
+              <div class="route-step">2</div>
+              <div><b>Получить план</b><span>Чек‑лист и риски</span></div>
+            </div>
+            <div class="route-card">
+              <div class="route-step">3</div>
+              <div><b>Запустить продажи</b><span>Первые каналы</span></div>
+            </div>
+            <button class="mock-button">Продолжить</button>
+          </div>
+        </div>
+        <div class="browser-card floating-card card-b">
+          <div class="chart-lines"><i></i><i></i><i></i><i></i></div>
+          <p>Unit‑экономика</p>
+          <b id="heroProfit">+18 400 ₽</b>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad product" id="product">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span></span> Что внутри</p>
+        <h2>Сайт выглядит как настоящий сервис, а не набор слайдов</h2>
+        <p>Логика продукта построена вокруг Jobs To Be Done: человек хочет открыть дело, но боится ошибок, документов и налогов. Сервис превращает страх в понятный план.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="icon-box">01</div>
+          <h3>Мастер запуска</h3>
+          <p>Собирает данные об идее и генерирует персональный путь: регистрация, налоги, документы, первые продажи.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="icon-box">02</div>
+          <h3>Калькуляторы</h3>
+          <p>НПД, УСН, себестоимость, маржа, точка безубыточности и базовая юнит‑экономика.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="icon-box">03</div>
+          <h3>ИИ‑ассистент</h3>
+          <p>В демо отвечает локально. Для реального ИИ подготовлен безопасный хук через backend‑proxy.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="icon-box">04</div>
+          <h3>Beta и оплата</h3>
+          <p>Есть тарифы, форма заявки, тестовый checkout и сохранение лидов в браузере.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad app-section" id="wizard">
+      <div class="app-layout">
+        <aside class="app-sidebar reveal">
+          <div class="user-card">
+            <span class="avatar">A</span>
+            <div><b>Новый проект</b><small>beta workspace</small></div>
+          </div>
+          <button class="side-link active" data-tab="plan">План запуска</button>
+          <button class="side-link" data-tab="taxes">Налоги</button>
+          <button class="side-link" data-tab="unit">Юнит‑экономика</button>
+          <button class="side-link" data-tab="docs">Документы</button>
+          <button class="side-link" data-tab="assistant">Ассистент</button>
+        </aside>
+
+        <div class="app-panel reveal">
+          <div class="panel-tab active" id="tab-plan">
+            <div class="panel-head">
+              <div><p class="eyebrow"><span></span> Мастер запуска</p><h2>Собери план под свою бизнес‑идею</h2></div>
+              <button class="ghost-btn" id="saveProjectBtn">Сохранить</button>
+            </div>
+            <form class="wizard-form" id="businessForm">
+              <label>Идея бизнеса<input name="idea" placeholder="Например: студия дизайна, кофейня, онлайн‑курс" required></label>
+              <label>Город<input name="city" placeholder="Москва, Казань, Сочи..." required></label>
+              <label>Формат<select name="format"><option>Самозанятость</option><option>ИП</option><option>ООО</option><option>Пока не знаю</option></select></label>
+              <label>Опыт<select name="experience"><option>Нет опыта</option><option>Есть фриланс/подработки</option><option>Уже были продажи</option></select></label>
+              <label>Планируемая выручка в месяц, ₽<input name="revenue" type="number" min="0" value="120000"></label>
+              <label>Стартовый бюджет, ₽<input name="budget" type="number" min="0" value="50000"></label>
+              <label class="wide">Главная сложность<textarea name="problem" placeholder="Боюсь ошибиться с налогами, не знаю документы, нет клиентов..."></textarea></label>
+              <button class="primary-btn wide" type="submit">Сгенерировать план</button>
+            </form>
+            <div class="generated-plan" id="planOutput" aria-live="polite"></div>
+          </div>
+
+          <div class="panel-tab" id="tab-taxes">
+            <div class="panel-head"><div><p class="eyebrow"><span></span> Калькулятор</p><h2>Быстрая оценка налоговой нагрузки</h2></div></div>
+            <div class="calc-grid">
+              <label>Доход в месяц, ₽<input id="taxRevenue" type="number" value="120000"></label>
+              <label>Расходы в месяц, ₽<input id="taxCosts" type="number" value="45000"></label>
+              <label>Режим<select id="taxMode"><option value="npd4">НПД 4% физлица</option><option value="npd6">НПД 6% юрлица</option><option value="usn6">УСН 6% доходы</option><option value="usn15">УСН 15% доходы‑расходы</option></select></label>
+              <button class="primary-btn" id="calcTaxBtn">Рассчитать</button>
+            </div>
+            <div class="result-card" id="taxResult"></div>
+            <p class="small-note">Расчёт учебный и упрощённый. Перед реальным запуском нужно проверить актуальные ставки и ограничения.</p>
+          </div>
+
+          <div class="panel-tab" id="tab-unit">
+            <div class="panel-head"><div><p class="eyebrow"><span></span> Метрики</p><h2>Юнит‑экономика первого продукта</h2></div></div>
+            <div class="calc-grid four">
+              <label>Цена, ₽<input id="price" type="number" value="990"></label>
+              <label>Себестоимость, ₽<input id="cost" type="number" value="160"></label>
+              <label>Реклама на клиента, ₽<input id="cac" type="number" value="280"></label>
+              <label>Покупок на клиента<input id="orders" type="number" step="0.1" value="1.4"></label>
+              <button class="primary-btn" id="unitBtn">Посчитать</button>
+            </div>
+            <div class="unit-output" id="unitOutput"></div>
+          </div>
+
+          <div class="panel-tab" id="tab-docs">
+            <div class="panel-head"><div><p class="eyebrow"><span></span> Чек‑лист</p><h2>Документы и первые действия</h2></div><button class="ghost-btn" id="exportChecklist">Скачать TXT</button></div>
+            <div class="checklist" id="docsChecklist">
+              <label><input type="checkbox"> Определить правовой формат: НПД / ИП / ООО</label>
+              <label><input type="checkbox"> Проверить ограничения режима и вид деятельности</label>
+              <label><input type="checkbox"> Подготовить паспортные данные и ИНН для регистрации</label>
+              <label><input type="checkbox"> Выбрать ОКВЭД и систему налогообложения</label>
+              <label><input type="checkbox"> Создать простой финансовый план на 3 месяца</label>
+              <label><input type="checkbox"> Подготовить оферту, политику обработки данных и шаблон договора</label>
+              <label><input type="checkbox"> Запустить первый канал продаж и собрать обратную связь</label>
+            </div>
+          </div>
+
+          <div class="panel-tab" id="tab-assistant">
+            <div class="panel-head"><div><p class="eyebrow"><span></span> AI beta</p><h2>Ассистент по запуску бизнеса</h2></div><button class="ghost-btn" id="aiSettingsBtn">Подключить реальный ИИ</button></div>
+            <div class="chat-box" id="chatBox">
+              <div class="msg bot">Привет! Я помогу выбрать формат бизнеса, прикинуть налоги и составить первые шаги. Напиши идею бизнеса или вопрос.</div>
+            </div>
+            <form class="chat-form" id="chatForm">
+              <input id="chatInput" placeholder="Например: хочу открыть кофейню, с чего начать?" autocomplete="off" />
+              <button class="primary-btn" type="submit">Отправить</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad tools" id="tools">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span></span> Не просто лендинг</p>
+        <h2>Функции, которые уже работают в браузере</h2>
+      </div>
+      <div class="workflow-grid">
+        <article class="workflow-card reveal"><b>01</b><h3>Онбординг</h3><p>Ввод идеи, города, бюджета и проблемы. На выходе — персональный roadmap.</p></article>
+        <article class="workflow-card reveal"><b>02</b><h3>Расчёты</h3><p>Налоги и unit‑экономика считаются без сервера. Данные остаются у пользователя.</p></article>
+        <article class="workflow-card reveal"><b>03</b><h3>Beta‑лиды</h3><p>Форма раннего доступа сохраняет заявки локально и имитирует рабочий процесс MVP.</p></article>
+        <article class="workflow-card reveal"><b>04</b><h3>AI‑proxy ready</h3><p>Можно подключить OpenAI/другой LLM через безопасный serverless‑endpoint.</p></article>
+      </div>
+    </section>
+
+    <section class="section-pad pricing" id="pricing">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span></span> Монетизация</p>
+        <h2>Beta‑тарифы для проверки спроса</h2>
+        <p>Пока сайт размещается на GitHub Pages — оплата работает как тестовый checkout. Для реальных списаний нужен платёжный backend.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="price-card reveal">
+          <h3>Start</h3><p>Для проверки идеи</p><strong>0 ₽</strong>
+          <ul><li>План запуска</li><li>Базовые расчёты</li><li>Чек‑лист документов</li></ul>
+          <button class="secondary-btn" data-open-beta>Войти в beta</button>
+        </article>
+        <article class="price-card featured reveal">
+          <span class="badge">Лучший выбор</span><h3>Pro beta</h3><p>Для подготовки запуска</p><strong>490 ₽/мес</strong>
+          <ul><li>Расширенный план</li><li>AI‑ассистент</li><li>Экспорт чек‑листов</li></ul>
+          <button class="primary-btn" data-open-payment="pro">Оплатить тестово</button>
+        </article>
+        <article class="price-card reveal">
+          <h3>Mentor</h3><p>Для консультаций</p><strong>1 990 ₽</strong>
+          <ul><li>Разбор идеи</li><li>Финансовая модель</li><li>Пакет рекомендаций</li></ul>
+          <button class="secondary-btn" data-open-payment="mentor">Забронировать</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad beta-strip reveal">
+      <div>
+        <p class="eyebrow"><span></span> Ранний доступ</p>
+        <h2>Оставь заявку — сайт сохранит её как beta‑lead</h2>
+      </div>
+      <form class="beta-form" id="betaForm">
+        <input name="name" placeholder="Имя" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <select name="segment"><option>Фрилансер</option><option>Студент со стартапом</option><option>Владелец небольшой точки</option><option>Другое</option></select>
+        <button class="primary-btn" type="submit">Отправить</button>
+      </form>
+      <p id="betaStatus" class="status-text"></p>
+    </section>
+
+    <section class="section-pad faq" id="faq">
+      <div class="section-head reveal"><p class="eyebrow"><span></span> FAQ</p><h2>Что можно подключить дальше</h2></div>
+      <div class="accordion reveal">
+        <button class="acc-head">Можно ли подключить настоящий ИИ?<span>+</span></button>
+        <div class="acc-body"><p>Да. В сайт уже встроен режим proxy‑endpoint. Ключ нельзя хранить в открытом JavaScript на GitHub Pages, поэтому нужен небольшой backend на Vercel, Netlify, Cloudflare Workers или своём сервере.</p></div>
+        <button class="acc-head">Можно ли принимать настоящую оплату?<span>+</span></button>
+        <div class="acc-body"><p>Да, но через платёжный сервис и серверную проверку платежей. Сейчас checkout тестовый, чтобы показать сценарий без риска списаний.</p></div>
+        <button class="acc-head">Сайт можно залить на GitHub Pages?<span>+</span></button>
+        <div class="acc-body"><p>Да. Это статический проект: HTML, CSS, JS, manifest и service worker. Нужно положить файлы в репозиторий и включить Pages.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div><b>Бизнес‑Навигатор</b><p>Пошаговый помощник для первого бизнеса.</p></div>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+
+  <dialog class="modal" id="paymentModal">
+    <form method="dialog" class="modal-card" id="paymentForm">
+      <button class="modal-close" value="cancel" aria-label="Закрыть">×</button>
+      <p class="eyebrow"><span></span> Beta checkout</p>
+      <h2 id="paymentTitle">Оплата Pro beta</h2>
+      <p class="small-note">Тестовый режим: деньги не списываются. Для реальных платежей подключается платёжный backend.</p>
+      <label>Email<input name="email" type="email" placeholder="you@example.com" required></label>
+      <label>Имя<input name="name" placeholder="Имя" required></label>
+      <label>Карта<input name="card" inputmode="numeric" maxlength="19" placeholder="4242 4242 4242 4242" required></label>
+      <div class="two-col"><label>Срок<input name="exp" placeholder="12/28" required></label><label>CVC<input name="cvc" placeholder="123" required></label></div>
+      <button class="primary-btn" type="submit">Подтвердить тестовую оплату</button>
+      <p id="paymentStatus" class="status-text"></p>
+    </form>
+  </dialog>
+
+  <dialog class="modal" id="aiModal">
+    <form method="dialog" class="modal-card" id="aiConfigForm">
+      <button class="modal-close" value="cancel" aria-label="Закрыть">×</button>
+      <p class="eyebrow"><span></span> AI settings</p>
+      <h2>Подключение реального ИИ</h2>
+      <p class="small-note">Вставь URL своего backend‑proxy. API‑ключ на клиенте не хранится.</p>
+      <label>AI proxy URL<input name="endpoint" id="aiEndpoint" placeholder="https://your-domain.com/api/ai"></label>
+      <button class="primary-btn" type="submit">Сохранить endpoint</button>
+      <button class="secondary-btn" type="button" id="resetAI">Вернуть демо‑режим</button>
+      <p class="small-note">Пример proxy лежит в папке <code>functions/</code>.</p>
+    </form>
+  </dialog>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
